@@ -1,0 +1,24 @@
+{
+  "name": "cave-survey-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "水下洞穴导线测量与三维通道重建系统",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "perf": "tsx scripts/perf.ts"
+  },
+  "dependencies": {
+    "three": "^0.181.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.181.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
